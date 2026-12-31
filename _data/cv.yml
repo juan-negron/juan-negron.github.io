@@ -1,20 +1,55 @@
-- title: Experiencia
-  type: time_table
-  contents:
-    - title: AI/ML Engineer
-      institution: DaCodes
-      year: 2021-presente
-      description:
-        - Python, TypeScript, APIs, RAG y agentes LLM
-        - AWS ECS, Terraform, SST, GitHub Actions, n8n
-- title: Educacion
-  type: time_table
-  contents:
-    - title: M.Sc. Ciencias de la Computacion
-      institution: Universidad Autonoma de Yucatan
-      year: 2019
-- title: Certificaciones
-  type: list
-  contents:
-    - Claude Certified Architect - Foundations (2026)
-    - CertiProf Scrum Foundation (2024)
+cv:
+  name: Juan Jose Negron Granados
+  label: AI/ML Engineer
+  email: juseng7@gmail.com
+  location: Ciudad Juárez, México
+  image: ""
+  summary: AI/ML Engineer en DaCodes. Python 12 años, TypeScript ~5, APIs ~9, LLM/agentes ~5, AWS en producción.
+  social_networks:
+    - network: GitHub
+      username: juan-negron
+    - network: LinkedIn
+      username: juan-negron-granados
+  sections:
+    Experience:
+      - company: DaCodes
+        position: AI/ML Engineer
+        location: Remote, México
+        start_date: 2021-02
+        end_date: present
+        summary: Productos full-stack e IA en producción; Python, TypeScript, REST APIs, RAG, agentes LLM y MCP; AWS ECS, Terraform, SST, GitHub Actions, n8n.
+      - company: SoldAI
+        position: Development and Research Engineer
+        location: Mérida, Yucatán
+        start_date: 2018-05
+        end_date: 2021-02
+        summary: Investigación aplicada de IA a la industria y backend Node.js para productos SaaS.
+    Education:
+      - institution: Universidad Autónoma de Yucatán
+        location: Mérida, Yucatán
+        area: Computer Science
+        studyType: M.Sc.
+        start_date: 2017
+        end_date: 2019
+        highlights:
+          - "Tesis: detección del dzidzilché con imágenes aéreas multiespectrales y redes neuronales"
+      - institution: Universidad Autónoma de Yucatán
+        location: Mérida, Yucatán
+        area: Computer Engineering
+        studyType: B.Eng.
+        start_date: 2011
+        end_date: 2016
+    Certifications:
+      - name: Claude Certified Architect - Foundations
+        issuer: Anthropic
+        date: 2026-11
+      - name: Scrum Foundation
+        issuer: CertiProf
+        date: 2024-12
+    Skills:
+      - name: Languages
+        keywords: [Python, TypeScript, JavaScript, Node.js, SQL]
+      - name: AI
+        keywords: [LLM agents, RAG, MCP, Claude API, OpenAI, Gemini, Ollama, computer vision]
+      - name: Cloud
+        keywords: [AWS, ECS, Terraform, SST, GitHub Actions, Docker, n8n]

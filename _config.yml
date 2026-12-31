@@ -1,0 +1,20 @@
+title: Juan Jose Negron Granados
+first_name: Juan Jose
+middle_name:
+last_name: Negron Granados
+email: juseng7@gmail.com
+description: AI/ML Engineer en DaCodes | Claude Certified Architect | Maestro en Ciencias de la Computacion
+url: https://juan-negron.github.io
+baseurl:
+lang: es
+remote_theme: alshedivat/al-folio
+plugins:
+  - jekyll-remote-theme
+  - jekyll-scholar
+scholar:
+  last_name: [Negron Granados]
+  first_name: [Juan Jose]
+github_username: juan-negron
+linkedin_username: juan-negron-granados
+enable_darkmode: true
+enable_math: true

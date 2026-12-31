@@ -1,0 +1,20 @@
+- title: Experiencia
+  type: time_table
+  contents:
+    - title: AI/ML Engineer
+      institution: DaCodes
+      year: 2021-presente
+      description:
+        - Python, TypeScript, APIs, RAG y agentes LLM
+        - AWS ECS, Terraform, SST, GitHub Actions, n8n
+- title: Educacion
+  type: time_table
+  contents:
+    - title: M.Sc. Ciencias de la Computacion
+      institution: Universidad Autonoma de Yucatan
+      year: 2019
+- title: Certificaciones
+  type: list
+  contents:
+    - Claude Certified Architect - Foundations (2026)
+    - CertiProf Scrum Foundation (2024)

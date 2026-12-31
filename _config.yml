@@ -18,3 +18,5 @@ github_username: juan-negron
 linkedin_username: juan-negron-granados
 enable_darkmode: true
 enable_math: true
+include:
+  - _pages
